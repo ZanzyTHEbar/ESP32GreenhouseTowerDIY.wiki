@@ -1,4 +1,4 @@
-# :seedling: Welcome to the ESP32 Greenhouse Tower DIY wiki :seedling: :bangbang:
+:seedling: Welcome to the ESP32 Greenhouse Tower DIY wiki :seedling: :bangbang:
 
 ## Documentation Website
 
