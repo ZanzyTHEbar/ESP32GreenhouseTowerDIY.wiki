@@ -36,3 +36,4 @@ Repeat steps `1-4` for `pH7 and pH10`.
 The sensor used in this project has an accuracy of `+/- 0.2%`. The pH meter will operate within this accuracy in the temperature range of `7 - 46°C`. Outside of this range, the meter will have to be modified for temp compensation.
 
 > **Note**: The pH probe can be subjected to a range of `1 − 60 °C`.
+> Please use [this calculator](https://atlas-scientific.com/ph-temperature-calculator/) to determine the appropriate temperature range for your probe.
