@@ -1,10 +1,12 @@
-⚠️ This page is not done. ⚠️ 
-# Basic kit
+⚠️ This page is not done. ⚠️
+
+# Basic kit - Full DIY
+
 In the table below you'll find all the items needed to build the *Small and modular DIY kit*. The table shows the description of the item, quantity of how much or how many of each item you need and a link that goes to the site where I got the items from.
 
 The table is divided into four main sections: :droplet: `irrigation`, :zap: `electronics`, :mag: `sensors` and :wrench: `tools`. All of the irrigation items are for the parts handling liquids. The irrigation items can be found in the ebay link which takes you to a collection containing the items. **You will have to put in the amount yourself tough, since Ebay templates doesn't support for that functionality**. The excluded items are assumed that you can find by yourself or that you already have them. The goal for the *Basic kit* is to be as easy as possible. The kit has two parts: the aeroponics container and the vase in which you grow plants. :seedling:
 
-Instructions on how to put all of this together can be found at [imgur](http://imgur.com/user/SGPlants/submitted).
+Instructions on how to put all of this together can be found at [the documentation website](https://zanzythebar.github.io/ESP32GreenhouseTowerDIY/).
 
 | Amount | Description                      | Link     | Notes | Image |
 |  ---   | ---                              | ---      | ---   | ---   |
@@ -31,7 +33,7 @@ Instructions on how to put all of this together can be found at [imgur](http://i
 | 2      | sponge                           | excluded |       |       |
 | 4      | cable ties                       | excluded |       |       |
 |        | :zap: **electronics**            |          |       |       |
-| 1      | ardunio uno                      | [amazon](https://www.amazon.com/Arduino-Uno-R3-Microcontroller-A000066/dp/B008GRTSV6/ref=sr_1_1?ie=UTF8&qid=1500834010&sr=8-1&keywords=arduino) | | [image](https://images-na.ssl-images-amazon.com/images/I/51-rsyPvHOL.jpg)|
+| 1      | ESP32                      | [amazon](https://www.amazon.com/Arduino-Uno-R3-Microcontroller-A000066/dp/B008GRTSV6/ref=sr_1_1?ie=UTF8&qid=1500834010&sr=8-1&keywords=arduino) | | [image](https://images-na.ssl-images-amazon.com/images/I/51-rsyPvHOL.jpg)|
 | 1      | 2-channel relay                  | [amazon](https://www.amazon.com/GEREE-2-Channel-Module-Optocoupler-Arduino/dp/B00PS4ZEDQ/ref=pd_sim_469_5?_encoding=UTF8&pd_rd_i=B00PS4ZEDQ&pd_rd_r=6WHHZFEE4G82HCH34B5V&pd_rd_w=cI57m&pd_rd_wg=HNLVd&psc=1&refRID=6WHHZFEE4G82HCH34B5V) | | [image](https://images-na.ssl-images-amazon.com/images/I/71lCPzMeQxL._SL1001_.jpg) |
 | 1      | 12V power supply                 | [ebay](http://www.ebay.com/itm/172589666021?var=471422989078) | 8A for good measure and compensate for ebay quality, but in theory only 5A is necessary. Terminal block is included here but don't forget it if you buy another power supply | [image](http://i.ebayimg.com/images/g/QrcAAOSwepZXRl4n/s-l1600.jpg)|
 | 1      | breadboard jumper wires          | [amazon](https://www.amazon.com/GenBasic-Solderless-Ribbon-Breadboard-Prototyping/dp/B01L5UJ36U/ref=sr_1_3?s=electronics&ie=UTF8&qid=1500834685&sr=1-3&keywords=breadboard+jumper+wires+male+to+male) | | [image](https://images-na.ssl-images-amazon.com/images/I/81aCfJn%2B-wL._SL1500_.jpg)|
