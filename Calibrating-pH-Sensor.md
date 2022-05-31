@@ -1,6 +1,6 @@
 # Calibration of the Atlas Scientific pH Sensor
 
->**Note**: If you plan on using an external power supply for the ESP32, connect it to the ESP32 before doing the calibration. This will ensure that the reference levels are appropriately set, which will aid in the correct calibration.
+> **Note**: If you plan on using an external power supply for the ESP32, connect it to the ESP32 before doing the calibration. This will ensure that the reference levels are appropriately set, which will aid in the correct calibration.
 
 This pH meter can be calibrated to one, two or three-points calibration. Standard buffer solutions `(pH 4, 7 and 10)` are ***required***.
 
