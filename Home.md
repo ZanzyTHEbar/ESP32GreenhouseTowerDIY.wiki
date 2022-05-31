@@ -1,4 +1,4 @@
-# Welcome to the ESP32 Greenhouse Tower DIY wiki!
+# :seedling: Welcome to the ESP32 Greenhouse Tower DIY wiki :seedling: :bangbang:
 
 ## Documentation Website
 
@@ -15,6 +15,6 @@ Check back once a week and I'll probably will have added something new.
 
 ### How to Build
 
-The [List of materials](https://github.com/ZanzyTHEbar/ESP32GreenhouseTowerDIY/wiki/List-of-materials)
+The [List of materials](https://github.com/ZanzyTHEbar/ESP32GreenhouseTowerDIY/wiki/Materials-for-full-kit)
 page is used to document materials that I've tried, what I thought and our
 conclusions.
