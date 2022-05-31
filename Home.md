@@ -1,4 +1,4 @@
-# 🌱Welcome to the ESP32 Greenhouse Tower DIY wiki🌱:bangbang:
+# 🌱Welcome to the ESP32 Greenhouse Tower DIY wiki🌱
 
 ## Documentation Website
 
