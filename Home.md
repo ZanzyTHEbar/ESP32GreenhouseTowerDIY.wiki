@@ -4,7 +4,9 @@
 
 This project fully supports Github Pages.
 
-Please see the [Github Pages documentation](https://zanzythebar.github.io/ESP32GreenhouseTowerDIY/) for more detailed information, pictures, and a custom WebSerial Uploader Tool.
+Please see the [Github Pages documentation](https://zanzythebar.github.io/ESP32GreenhouseTowerDIY/) for more detailed information, pictures, and a custom  [WebSerial](https://zanzythebar.github.io/ESP32GreenhouseTowerDIY/OTA) Uploader Tool.
+
+***[what is WebSerial?](https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API)***
 
 That's right, the documentation website allows you to customize, build, and upload the project firmware directly to your ESP32! All without downloading any additional software.
 
